@@ -1,0 +1,24 @@
+# Build artifacts
+build/
+**/build/
+
+# Python virtual environments
+.venv/
+
+# OS / local metadata
+.DS_Store
+
+# Runtime/debug outputs
+data/param_sync_debug.ndjson
+shared/params_snapshot.json
+
+# Keep only minimal reference input data
+data/*
+!data/reboot_params.json
+
+# Non-essential generated data outputs
+main_tester_results.json
+parameter_update_breakdown.json
+
+# Nested repository metadata (when vendored accidentally)
+**/.git
